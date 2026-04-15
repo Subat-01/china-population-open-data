@@ -1,0 +1,77 @@
+dataset_name,field_name,field_type,description,example
+provincial_annual,region_code,string,国家统计地区编码,110000
+provincial_annual,region_name,string,地区名称，仅作展示,北京市
+provincial_annual,region_level,string,地区层级，province/municipality,municipality
+provincial_annual,stat_year,int,统计年份,2025
+provincial_annual,metric_code,string,指标编码,resident_total_population
+provincial_annual,caliber_code,string,统计口径,resident
+provincial_annual,value,number,指标值,2180.0
+provincial_annual,unit_code,string,单位编码,wan_person
+provincial_annual,source_title,string,来源标题,北京市2025年国民经济和社会发展统计公报
+provincial_annual,source_org,string,来源机构,北京市统计局 国家统计局北京调查总队
+provincial_annual,source_url,string,来源页面链接,https://www.beijing.gov.cn/...
+provincial_annual,source_publish_date,date,来源发布日期；若官方库未暴露稳定日期，则记录快照日期,2026-03-25
+provincial_annual,source_version,string,版本或快照标识,beijing_communique_2025
+provincial_annual,remark,string,补充说明,官方统计公报
+provincial_annual,verification_status,string,verified/derived_from_official_table,verified
+key_city_annual,region_code,string,国家统计地区编码,110000
+key_city_annual,region_name,string,地区名称，仅作展示,北京市
+key_city_annual,region_level,string,地区层级，province/municipality,municipality
+key_city_annual,stat_year,int,统计年份,2025
+key_city_annual,metric_code,string,指标编码,resident_total_population
+key_city_annual,caliber_code,string,统计口径,resident
+key_city_annual,value,number,指标值,2180.0
+key_city_annual,unit_code,string,单位编码,wan_person
+key_city_annual,source_title,string,来源标题,北京市2025年国民经济和社会发展统计公报
+key_city_annual,source_org,string,来源机构,北京市统计局 国家统计局北京调查总队
+key_city_annual,source_url,string,来源页面链接,https://www.beijing.gov.cn/...
+key_city_annual,source_publish_date,date,来源发布日期；若官方库未暴露稳定日期，则记录快照日期,2026-03-25
+key_city_annual,source_version,string,版本或快照标识,beijing_communique_2025
+key_city_annual,remark,string,补充说明,官方统计公报
+key_city_annual,verification_status,string,verified/derived_from_official_table,verified
+national_structure,region_code,string,国家统计地区编码,110000
+national_structure,region_name,string,地区名称，仅作展示,北京市
+national_structure,region_level,string,地区层级，province/municipality,municipality
+national_structure,stat_year,int,统计年份,2025
+national_structure,metric_code,string,指标编码,resident_total_population
+national_structure,caliber_code,string,统计口径,resident
+national_structure,value,number,指标值,2180.0
+national_structure,unit_code,string,单位编码,wan_person
+national_structure,structure_type,string,national_structure 子类型,age
+national_structure,label,string,展示标签,0-14岁人口
+national_structure,sex_code,string,性别编码，sex 类型使用,male
+national_structure,scheme_code,string,年龄方案编码，age 类型使用,AGE_0_14_15_64_65P
+national_structure,group_code,string,年龄分组编码，age 类型使用,0_14
+national_structure,source_title,string,来源标题,北京市2025年国民经济和社会发展统计公报
+national_structure,source_org,string,来源机构,北京市统计局 国家统计局北京调查总队
+national_structure,source_url,string,来源页面链接,https://www.beijing.gov.cn/...
+national_structure,source_publish_date,date,来源发布日期；若官方库未暴露稳定日期，则记录快照日期,2026-03-25
+national_structure,source_version,string,版本或快照标识,beijing_communique_2025
+national_structure,remark,string,补充说明,官方统计公报
+national_structure,verification_status,string,verified/derived_from_official_table,verified
+source_manifest,dataset_name,string,所属公开子集,provincial_annual
+source_manifest,source_key,string,来源唯一键,national_2025_communique
+source_manifest,source_title,string,来源标题,中华人民共和国2025年国民经济和社会发展统计公报
+source_manifest,source_org,string,来源机构,国家统计局
+source_manifest,source_url,string,来源链接,https://www.stats.gov.cn/...
+source_manifest,source_publish_date,date,发布日期或快照日期,2026-02-28
+source_manifest,source_version,string,来源版本,national_communique_2025
+source_manifest,collection_method,string,采集方式,verified_manual_entry
+source_manifest,verification_status,string,verified/derived_from_official_table,verified
+source_manifest,coverage_scope,string,覆盖范围说明,全国 2025 年年度指标
+source_manifest,note,string,补充说明,直接链接到官方公报
+coverage_manifest,dataset_name,string,所属公开子集,key_city_annual
+coverage_manifest,region_code,string,国家统计地区编码,330200
+coverage_manifest,region_name,string,地区名称,宁波市
+coverage_manifest,region_level,string,地区层级,prefecture_city
+coverage_manifest,metric_code,string,指标编码,resident_total_population
+coverage_manifest,structure_type,string,national_structure 使用的子类型,
+coverage_manifest,caliber_code,string,统计口径,resident
+coverage_manifest,start_year,int,首个可用年份,2020
+coverage_manifest,end_year,int,最后可用年份,2024
+coverage_manifest,latest_continuous_years,int,以最新年份向前连续可用点数,2
+coverage_manifest,analysis_ready,int,是否建议直接分析,1
+coverage_manifest,forecast_ready,int,是否建议直接预测,0
+coverage_manifest,max_horizon_years,int,建议最大预测年限,0
+coverage_manifest,record_count,int,记录数,3
+coverage_manifest,note,string,覆盖说明,仅补齐 2020、2023、2024 官方值

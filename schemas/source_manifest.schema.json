@@ -1,0 +1,68 @@
+[
+  {
+    "name": "dataset_name",
+    "type": "string",
+    "description": "所属公开子集",
+    "example": "provincial_annual"
+  },
+  {
+    "name": "source_key",
+    "type": "string",
+    "description": "来源唯一键",
+    "example": "national_2025_communique"
+  },
+  {
+    "name": "source_title",
+    "type": "string",
+    "description": "来源标题",
+    "example": "中华人民共和国2025年国民经济和社会发展统计公报"
+  },
+  {
+    "name": "source_org",
+    "type": "string",
+    "description": "来源机构",
+    "example": "国家统计局"
+  },
+  {
+    "name": "source_url",
+    "type": "string",
+    "description": "来源链接",
+    "example": "https://www.stats.gov.cn/..."
+  },
+  {
+    "name": "source_publish_date",
+    "type": "date",
+    "description": "发布日期或快照日期",
+    "example": "2026-02-28"
+  },
+  {
+    "name": "source_version",
+    "type": "string",
+    "description": "来源版本",
+    "example": "national_communique_2025"
+  },
+  {
+    "name": "collection_method",
+    "type": "string",
+    "description": "采集方式",
+    "example": "verified_manual_entry"
+  },
+  {
+    "name": "verification_status",
+    "type": "string",
+    "description": "verified/derived_from_official_table",
+    "example": "verified"
+  },
+  {
+    "name": "coverage_scope",
+    "type": "string",
+    "description": "覆盖范围说明",
+    "example": "全国 2025 年年度指标"
+  },
+  {
+    "name": "note",
+    "type": "string",
+    "description": "补充说明",
+    "example": "直接链接到官方公报"
+  }
+]

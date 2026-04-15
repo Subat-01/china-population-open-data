@@ -1,0 +1,92 @@
+[
+  {
+    "name": "dataset_name",
+    "type": "string",
+    "description": "所属公开子集",
+    "example": "key_city_annual"
+  },
+  {
+    "name": "region_code",
+    "type": "string",
+    "description": "国家统计地区编码",
+    "example": "330200"
+  },
+  {
+    "name": "region_name",
+    "type": "string",
+    "description": "地区名称",
+    "example": "宁波市"
+  },
+  {
+    "name": "region_level",
+    "type": "string",
+    "description": "地区层级",
+    "example": "prefecture_city"
+  },
+  {
+    "name": "metric_code",
+    "type": "string",
+    "description": "指标编码",
+    "example": "resident_total_population"
+  },
+  {
+    "name": "structure_type",
+    "type": "string",
+    "description": "national_structure 使用的子类型",
+    "example": ""
+  },
+  {
+    "name": "caliber_code",
+    "type": "string",
+    "description": "统计口径",
+    "example": "resident"
+  },
+  {
+    "name": "start_year",
+    "type": "int",
+    "description": "首个可用年份",
+    "example": "2020"
+  },
+  {
+    "name": "end_year",
+    "type": "int",
+    "description": "最后可用年份",
+    "example": "2024"
+  },
+  {
+    "name": "latest_continuous_years",
+    "type": "int",
+    "description": "以最新年份向前连续可用点数",
+    "example": "2"
+  },
+  {
+    "name": "analysis_ready",
+    "type": "int",
+    "description": "是否建议直接分析",
+    "example": "1"
+  },
+  {
+    "name": "forecast_ready",
+    "type": "int",
+    "description": "是否建议直接预测",
+    "example": "0"
+  },
+  {
+    "name": "max_horizon_years",
+    "type": "int",
+    "description": "建议最大预测年限",
+    "example": "0"
+  },
+  {
+    "name": "record_count",
+    "type": "int",
+    "description": "记录数",
+    "example": "3"
+  },
+  {
+    "name": "note",
+    "type": "string",
+    "description": "覆盖说明",
+    "example": "仅补齐 2020、2023、2024 官方值"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "region_code",
+    "type": "string",
+    "description": "国家统计地区编码",
+    "example": "110000"
+  },
+  {
+    "name": "region_name",
+    "type": "string",
+    "description": "地区名称，仅作展示",
+    "example": "北京市"
+  },
+  {
+    "name": "region_level",
+    "type": "string",
+    "description": "地区层级，province/municipality",
+    "example": "municipality"
+  },
+  {
+    "name": "stat_year",
+    "type": "int",
+    "description": "统计年份",
+    "example": "2025"
+  },
+  {
+    "name": "metric_code",
+    "type": "string",
+    "description": "指标编码",
+    "example": "resident_total_population"
+  },
+  {
+    "name": "caliber_code",
+    "type": "string",
+    "description": "统计口径",
+    "example": "resident"
+  },
+  {
+    "name": "value",
+    "type": "number",
+    "description": "指标值",
+    "example": "2180.0"
+  },
+  {
+    "name": "unit_code",
+    "type": "string",
+    "description": "单位编码",
+    "example": "wan_person"
+  },
+  {
+    "name": "structure_type",
+    "type": "string",
+    "description": "national_structure 子类型",
+    "example": "age"
+  },
+  {
+    "name": "label",
+    "type": "string",
+    "description": "展示标签",
+    "example": "0-14岁人口"
+  },
+  {
+    "name": "sex_code",
+    "type": "string",
+    "description": "性别编码，sex 类型使用",
+    "example": "male"
+  },
+  {
+    "name": "scheme_code",
+    "type": "string",
+    "description": "年龄方案编码，age 类型使用",
+    "example": "AGE_0_14_15_64_65P"
+  },
+  {
+    "name": "group_code",
+    "type": "string",
+    "description": "年龄分组编码，age 类型使用",
+    "example": "0_14"
+  },
+  {
+    "name": "source_title",
+    "type": "string",
+    "description": "来源标题",
+    "example": "北京市2025年国民经济和社会发展统计公报"
+  },
+  {
+    "name": "source_org",
+    "type": "string",
+    "description": "来源机构",
+    "example": "北京市统计局 国家统计局北京调查总队"
+  },
+  {
+    "name": "source_url",
+    "type": "string",
+    "description": "来源页面链接",
+    "example": "https://www.beijing.gov.cn/..."
+  },
+  {
+    "name": "source_publish_date",
+    "type": "date",
+    "description": "来源发布日期；若官方库未暴露稳定日期，则记录快照日期",
+    "example": "2026-03-25"
+  },
+  {
+    "name": "source_version",
+    "type": "string",
+    "description": "版本或快照标识",
+    "example": "beijing_communique_2025"
+  },
+  {
+    "name": "remark",
+    "type": "string",
+    "description": "补充说明",
+    "example": "官方统计公报"
+  },
+  {
+    "name": "verification_status",
+    "type": "string",
+    "description": "verified/derived_from_official_table",
+    "example": "verified"
+  }
+]

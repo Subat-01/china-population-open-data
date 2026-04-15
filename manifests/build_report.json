@@ -1,0 +1,33 @@
+{
+  "build_date": "2026-04-15",
+  "provincial_annual": {
+    "row_count": 1756,
+    "region_count": 31,
+    "year_range": [
+      2011,
+      2025
+    ]
+  },
+  "national_structure": {
+    "row_count": 181,
+    "metric_count": 10,
+    "year_range": [
+      2011,
+      2025
+    ]
+  },
+  "key_city_annual": {
+    "row_count": 52,
+    "city_count": 12,
+    "year_range": [
+      2020,
+      2024
+    ]
+  },
+  "provincial_baseline_validation": {
+    "baseline_count": 1736,
+    "rebuilt_count": 1736,
+    "missing_key_count": 0,
+    "extra_key_count": 0
+  }
+}
